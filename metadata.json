@@ -1,0 +1,7 @@
+{
+  "name": "ALSLIME - AI Powered Music Hub",
+  "description": "A modern, minimalist music streaming platform for listeners and independent artists, featuring AI-driven discovery and seamless local file previews.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
